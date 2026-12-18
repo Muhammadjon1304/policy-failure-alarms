@@ -20,7 +20,7 @@ const chart = (s, data, title, x, y, w, h, o = {}) => s.addChart(p.charts.BAR, d
 
 let s = add("Dark", "Can a robot tell harmless from harmful visual change?");
 T(s, "Policy-aware failure alarms for robot policies", 0.7, 3.45, 7, 0.5, { fontSize: 22, color: C.accent3 });
-T(s, "Ravshan Jumanazarov 230835\nMuhammadjon Parpiyev 230274\nShohjahon Razzoqov 230385\nMardonali Fayzullayev 230423", 0.7, 4.5, 7, 1.4, { fontSize: 16, color: C.background1 });
+T(s, "Muhammadjon Parpiyev 230274\nShohjahon Razzoqov 230385\nMardonali Fayzullayev 230423", 0.7, 4.5, 7, 1.4, { fontSize: 16, color: C.background1 });
 T(s, "P20, CS3-23, Computer Vision, Central Asian University", 0.7, 6.4, 7, 0.35, { fontSize: 13, color: C.accent4 });
 pic(s, "camera_frame", 8.3, 1.2, 4.3, "Simulated robot arm seen from a moved camera");
 T(s, "The camera moved. Will the robot still succeed?", 8.3, 5.65, 4.3, 0.4, { fontSize: 14, color: C.background1 });

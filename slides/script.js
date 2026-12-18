@@ -1,6 +1,6 @@
 // What to say on each slide. Used for the speaker notes and for docs/SLIDE_SCRIPT.md.
 module.exports = [
- { title: "Title", time: "0:00–0:30", who: "Ravshan", say:
+ { title: "Title", time: "0:00–0:30", who: "Muhammadjon", say:
 `Good afternoon. Our project is about robots that work from camera images. When something in the scene looks different, the robot sometimes fails and sometimes does fine. We built an alarm that tries to tell these two cases apart. It worked for one of our two robots and did not work for the other. We will show you both.` },
  { title: "Same change, different harm", time: "0:30–1:20", who: "Muhammadjon", say:
 `A robot policy is a neural network. Camera images go in, arm movements come out. We trained two of them. They are the same, except that one also has a camera on its wrist.
@@ -10,7 +10,7 @@ So you cannot look at an image and say "this change is dangerous". It depends on
 `Most failure alarms ask: "Is this image unfamiliar?" If the light changes, the image is unfamiliar, so they fire, even when the robot is doing fine. That is a false alarm.
 We ask a different question: "Would the robot act differently without this change?"
 Our baseline is DINOv2 k-nearest neighbours. It measures how far an image is from the training images, so it represents the first question. We test whether ours gives fewer false alarms without missing more failures.` },
- { title: "Our alarm removes the change and asks again", time: "2:05–3:20", who: "Ravshan", say:
+ { title: "Our alarm removes the change and asks again", time: "2:05–3:20", who: "Shohjahon", say:
 `The method has four steps.
 First, we find the parts of the image that differ from the demonstrations. They are red here.
 Second, we replace those parts with pixels from the most similar demonstration image. The green picture is only a sketch of where that happens.
@@ -36,7 +36,7 @@ We also did not run three stronger published alarms: FIPER, FAIL-Detect and STAC
 [Episode 2] The same scene, without the wrist camera. This robot fails, and our alarm fires.
 [Episode 3] Now the dark scene. The robot fails and our alarm just misses it.
 [Episode 4] The same dark scene with the other robot. It succeeds, but our alarm fires for a moment. That is a false alarm.` },
- { title: "Asking the policy helps, but not always", time: "7:15–8:00", who: "Ravshan", say:
+ { title: "Asking the policy helps, but not always", time: "7:15–8:00", who: "Mardonali", say:
 `To conclude: asking the robot's own network cut false alarms from 83 to 14 percent when the robot had a wrist camera. Without it, the alarm did not help.
 Our test is small: one set of tasks, one training run, and only simulation.
 Next, we would run the missing baselines, train more seeds, and test whole-image replacement as the main method. Thank you. We are happy to answer questions.` },

@@ -6,7 +6,6 @@ Paper: [`main.pdf`](main.pdf) · Poster: [`poster/Failure_Alarms_Poster.pdf`](po
 
 | Member | Student ID |
 |---|---|
-| Ravshan Jumanazarov | 230835 |
 | Muhammadjon Parpiyev | 230274 |
 | Shohjahon Razzoqov | 230385 |
 | Mardonali Fayzullayev | 230423 |
