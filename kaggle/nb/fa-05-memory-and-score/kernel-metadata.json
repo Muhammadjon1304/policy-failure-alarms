@@ -1,0 +1,22 @@
+{
+ "id": "muhammadjonparpiyev/fa-05-memory-and-score",
+ "title": "FA 05 memory and score",
+ "code_file": "fa-05-memory-and-score.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_tpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "muhammadjonparpiyev/fa-code"
+ ],
+ "kernel_sources": [
+  "muhammadjonparpiyev/fa-01-smoke-and-data",
+  "muhammadjonparpiyev/fa-02-train-dp",
+  "muhammadjonparpiyev/fa-04-rollouts"
+ ],
+ "competition_sources": [],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

@@ -1,0 +1,8 @@
+[project]
+name = "failalarm"
+version = "0.1.0"
+description = "Policy-aware failure alarms for visuomotor imitation policies (LIBERO / LIBERO-Plus, MuJoCo)"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["fa"]

@@ -1,0 +1,26 @@
+
+=== dp_wrist: 598 episodes ok, 0 errors
+family          n  success%  #succ  #fail  sec/ep  MB/ep
+background     60      13.3      8     52   110.2   2.19
+camera         60      53.3     32     28    97.6   2.02
+clean         300      80.3    241     59    74.9   1.53
+layout         60      55.0     33     27    96.5   1.87
+light          58       5.2      3     55   170.5   2.02
+noise          60      86.7     52      8   182.9   1.53
+
+=== dp_nowrist: 598 episodes ok, 0 errors
+family          n  success%  #succ  #fail  sec/ep  MB/ep
+background     60      33.3     20     40   136.0   1.06
+camera         60      16.7     10     50   148.9   1.33
+clean         300      70.7    212     88   108.0   0.90
+layout         60      65.0     39     21   120.2   0.96
+light          58      41.4     24     34   198.8   0.89
+noise          60      46.7     28     32   264.0   1.06
+
+=== pilot gate
+[PASS] dp_wrist: clean success 80.3% (need >= 70%)
+[PASS] dp_wrist: shifted episodes have both outcomes (128 succ / 170 fail)
+[PASS] dp_nowrist: clean success 70.7% (need >= 70%)
+[PASS] dp_nowrist: shifted episodes have both outcomes (121 succ / 177 fail)
+[PASS] camera-shift success differs by 36.7 points (need >= 15): dp_wrist 53.3%, dp_nowrist 16.7%
+GATE PASSED

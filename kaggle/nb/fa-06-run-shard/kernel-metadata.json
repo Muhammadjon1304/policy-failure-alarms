@@ -1,0 +1,22 @@
+{
+ "id": "muhammadjonparpiyev/fa-06-run-shard",
+ "title": "FA 06 run shard",
+ "code_file": "fa-06-run-shard.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_tpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "muhammadjonparpiyev/fa-code"
+ ],
+ "kernel_sources": [
+  "muhammadjonparpiyev/fa-01-smoke-and-data",
+  "muhammadjonparpiyev/fa-02-train-dp",
+  "muhammadjonparpiyev/fa-06-run-shard"
+ ],
+ "competition_sources": [],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

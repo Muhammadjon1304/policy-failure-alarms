@@ -1,0 +1,20 @@
+{
+ "id": "muhammadjonparpiyev/fa-04-rollouts",
+ "title": "FA 04 rollouts",
+ "code_file": "fa-04-rollouts.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_tpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "muhammadjonparpiyev/fa-code"
+ ],
+ "kernel_sources": [
+  "muhammadjonparpiyev/fa-02-train-dp"
+ ],
+ "competition_sources": [],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

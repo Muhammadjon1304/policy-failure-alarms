@@ -1,0 +1,17 @@
+{
+ "id": "muhammadjonparpiyev/fa-01-smoke-and-data",
+ "title": "FA 01 smoke and data",
+ "code_file": "fa-01-smoke-and-data.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_tpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "muhammadjonparpiyev/fa-code"
+ ],
+ "kernel_sources": [],
+ "competition_sources": [],
+ "model_sources": []
+}

@@ -1,0 +1,492 @@
+[
+ {
+  "method": "cf_drift",
+  "policy": "dp_wrist",
+  "family": "background",
+  "failure_rate": 0.8541666666666666,
+  "alarm_rate": 0.8333333333333334
+ },
+ {
+  "method": "cf_drift",
+  "policy": "dp_wrist",
+  "family": "camera",
+  "failure_rate": 0.45833333333333337,
+  "alarm_rate": 0.6666666666666666
+ },
+ {
+  "method": "cf_drift",
+  "policy": "dp_wrist",
+  "family": "layout",
+  "failure_rate": 0.5208333333333333,
+  "alarm_rate": 0.3958333333333333
+ },
+ {
+  "method": "cf_drift",
+  "policy": "dp_wrist",
+  "family": "light",
+  "failure_rate": 0.9565217391304348,
+  "alarm_rate": 0.7391304347826086
+ },
+ {
+  "method": "cf_drift",
+  "policy": "dp_wrist",
+  "family": "noise",
+  "failure_rate": 0.14583333333333337,
+  "alarm_rate": 0.16666666666666666
+ },
+ {
+  "method": "cf_drift",
+  "policy": "dp_nowrist",
+  "family": "background",
+  "failure_rate": 0.625,
+  "alarm_rate": 1.0
+ },
+ {
+  "method": "cf_drift",
+  "policy": "dp_nowrist",
+  "family": "camera",
+  "failure_rate": 0.7916666666666666,
+  "alarm_rate": 1.0
+ },
+ {
+  "method": "cf_drift",
+  "policy": "dp_nowrist",
+  "family": "layout",
+  "failure_rate": 0.33333333333333337,
+  "alarm_rate": 0.6666666666666666
+ },
+ {
+  "method": "cf_drift",
+  "policy": "dp_nowrist",
+  "family": "light",
+  "failure_rate": 0.6739130434782609,
+  "alarm_rate": 0.9782608695652174
+ },
+ {
+  "method": "cf_drift",
+  "policy": "dp_nowrist",
+  "family": "noise",
+  "failure_rate": 0.5,
+  "alarm_rate": 0.9791666666666666
+ },
+ {
+  "method": "cf_drift_tau995",
+  "policy": "dp_wrist",
+  "family": "background",
+  "failure_rate": 0.8541666666666666,
+  "alarm_rate": 0.8541666666666666
+ },
+ {
+  "method": "cf_drift_tau995",
+  "policy": "dp_wrist",
+  "family": "camera",
+  "failure_rate": 0.45833333333333337,
+  "alarm_rate": 0.7083333333333334
+ },
+ {
+  "method": "cf_drift_tau995",
+  "policy": "dp_wrist",
+  "family": "layout",
+  "failure_rate": 0.5208333333333333,
+  "alarm_rate": 0.4166666666666667
+ },
+ {
+  "method": "cf_drift_tau995",
+  "policy": "dp_wrist",
+  "family": "light",
+  "failure_rate": 0.9565217391304348,
+  "alarm_rate": 0.717391304347826
+ },
+ {
+  "method": "cf_drift_tau995",
+  "policy": "dp_wrist",
+  "family": "noise",
+  "failure_rate": 0.14583333333333337,
+  "alarm_rate": 0.22916666666666666
+ },
+ {
+  "method": "cf_drift_tau995",
+  "policy": "dp_nowrist",
+  "family": "background",
+  "failure_rate": 0.625,
+  "alarm_rate": 1.0
+ },
+ {
+  "method": "cf_drift_tau995",
+  "policy": "dp_nowrist",
+  "family": "camera",
+  "failure_rate": 0.7916666666666666,
+  "alarm_rate": 1.0
+ },
+ {
+  "method": "cf_drift_tau995",
+  "policy": "dp_nowrist",
+  "family": "layout",
+  "failure_rate": 0.33333333333333337,
+  "alarm_rate": 0.6875
+ },
+ {
+  "method": "cf_drift_tau995",
+  "policy": "dp_nowrist",
+  "family": "light",
+  "failure_rate": 0.6739130434782609,
+  "alarm_rate": 0.9782608695652174
+ },
+ {
+  "method": "cf_drift_tau995",
+  "policy": "dp_nowrist",
+  "family": "noise",
+  "failure_rate": 0.5,
+  "alarm_rate": 0.9791666666666666
+ },
+ {
+  "method": "dino_knn",
+  "policy": "dp_wrist",
+  "family": "background",
+  "failure_rate": 0.8541666666666666,
+  "alarm_rate": 1.0
+ },
+ {
+  "method": "dino_knn",
+  "policy": "dp_wrist",
+  "family": "camera",
+  "failure_rate": 0.45833333333333337,
+  "alarm_rate": 1.0
+ },
+ {
+  "method": "dino_knn",
+  "policy": "dp_wrist",
+  "family": "layout",
+  "failure_rate": 0.5208333333333333,
+  "alarm_rate": 0.6458333333333334
+ },
+ {
+  "method": "dino_knn",
+  "policy": "dp_wrist",
+  "family": "light",
+  "failure_rate": 0.9565217391304348,
+  "alarm_rate": 1.0
+ },
+ {
+  "method": "dino_knn",
+  "policy": "dp_wrist",
+  "family": "noise",
+  "failure_rate": 0.14583333333333337,
+  "alarm_rate": 0.9791666666666666
+ },
+ {
+  "method": "dino_knn",
+  "policy": "dp_nowrist",
+  "family": "background",
+  "failure_rate": 0.625,
+  "alarm_rate": 1.0
+ },
+ {
+  "method": "dino_knn",
+  "policy": "dp_nowrist",
+  "family": "camera",
+  "failure_rate": 0.7916666666666666,
+  "alarm_rate": 1.0
+ },
+ {
+  "method": "dino_knn",
+  "policy": "dp_nowrist",
+  "family": "layout",
+  "failure_rate": 0.33333333333333337,
+  "alarm_rate": 0.4375
+ },
+ {
+  "method": "dino_knn",
+  "policy": "dp_nowrist",
+  "family": "light",
+  "failure_rate": 0.6739130434782609,
+  "alarm_rate": 0.6739130434782609
+ },
+ {
+  "method": "dino_knn",
+  "policy": "dp_nowrist",
+  "family": "noise",
+  "failure_rate": 0.5,
+  "alarm_rate": 1.0
+ },
+ {
+  "method": "dino_maha",
+  "policy": "dp_wrist",
+  "family": "background",
+  "failure_rate": 0.8541666666666666,
+  "alarm_rate": 1.0
+ },
+ {
+  "method": "dino_maha",
+  "policy": "dp_wrist",
+  "family": "camera",
+  "failure_rate": 0.45833333333333337,
+  "alarm_rate": 1.0
+ },
+ {
+  "method": "dino_maha",
+  "policy": "dp_wrist",
+  "family": "layout",
+  "failure_rate": 0.5208333333333333,
+  "alarm_rate": 0.8125
+ },
+ {
+  "method": "dino_maha",
+  "policy": "dp_wrist",
+  "family": "light",
+  "failure_rate": 0.9565217391304348,
+  "alarm_rate": 1.0
+ },
+ {
+  "method": "dino_maha",
+  "policy": "dp_wrist",
+  "family": "noise",
+  "failure_rate": 0.14583333333333337,
+  "alarm_rate": 1.0
+ },
+ {
+  "method": "dino_maha",
+  "policy": "dp_nowrist",
+  "family": "background",
+  "failure_rate": 0.625,
+  "alarm_rate": 1.0
+ },
+ {
+  "method": "dino_maha",
+  "policy": "dp_nowrist",
+  "family": "camera",
+  "failure_rate": 0.7916666666666666,
+  "alarm_rate": 1.0
+ },
+ {
+  "method": "dino_maha",
+  "policy": "dp_nowrist",
+  "family": "layout",
+  "failure_rate": 0.33333333333333337,
+  "alarm_rate": 0.7708333333333334
+ },
+ {
+  "method": "dino_maha",
+  "policy": "dp_nowrist",
+  "family": "light",
+  "failure_rate": 0.6739130434782609,
+  "alarm_rate": 1.0
+ },
+ {
+  "method": "dino_maha",
+  "policy": "dp_nowrist",
+  "family": "noise",
+  "failure_rate": 0.5,
+  "alarm_rate": 1.0
+ },
+ {
+  "method": "random_loc",
+  "policy": "dp_wrist",
+  "family": "background",
+  "failure_rate": 0.8541666666666666,
+  "alarm_rate": 0.9166666666666666
+ },
+ {
+  "method": "random_loc",
+  "policy": "dp_wrist",
+  "family": "camera",
+  "failure_rate": 0.45833333333333337,
+  "alarm_rate": 0.8958333333333334
+ },
+ {
+  "method": "random_loc",
+  "policy": "dp_wrist",
+  "family": "layout",
+  "failure_rate": 0.5208333333333333,
+  "alarm_rate": 0.375
+ },
+ {
+  "method": "random_loc",
+  "policy": "dp_wrist",
+  "family": "light",
+  "failure_rate": 0.9565217391304348,
+  "alarm_rate": 0.8913043478260869
+ },
+ {
+  "method": "random_loc",
+  "policy": "dp_wrist",
+  "family": "noise",
+  "failure_rate": 0.14583333333333337,
+  "alarm_rate": 0.4166666666666667
+ },
+ {
+  "method": "random_loc",
+  "policy": "dp_nowrist",
+  "family": "background",
+  "failure_rate": 0.625,
+  "alarm_rate": 1.0
+ },
+ {
+  "method": "random_loc",
+  "policy": "dp_nowrist",
+  "family": "camera",
+  "failure_rate": 0.7916666666666666,
+  "alarm_rate": 1.0
+ },
+ {
+  "method": "random_loc",
+  "policy": "dp_nowrist",
+  "family": "layout",
+  "failure_rate": 0.33333333333333337,
+  "alarm_rate": 0.5416666666666666
+ },
+ {
+  "method": "random_loc",
+  "policy": "dp_nowrist",
+  "family": "light",
+  "failure_rate": 0.6739130434782609,
+  "alarm_rate": 0.9565217391304348
+ },
+ {
+  "method": "random_loc",
+  "policy": "dp_nowrist",
+  "family": "noise",
+  "failure_rate": 0.5,
+  "alarm_rate": 0.9583333333333334
+ },
+ {
+  "method": "neutral_fill",
+  "policy": "dp_wrist",
+  "family": "background",
+  "failure_rate": 0.8541666666666666,
+  "alarm_rate": 0.7291666666666666
+ },
+ {
+  "method": "neutral_fill",
+  "policy": "dp_wrist",
+  "family": "camera",
+  "failure_rate": 0.45833333333333337,
+  "alarm_rate": 0.5625
+ },
+ {
+  "method": "neutral_fill",
+  "policy": "dp_wrist",
+  "family": "layout",
+  "failure_rate": 0.5208333333333333,
+  "alarm_rate": 0.375
+ },
+ {
+  "method": "neutral_fill",
+  "policy": "dp_wrist",
+  "family": "light",
+  "failure_rate": 0.9565217391304348,
+  "alarm_rate": 0.8260869565217391
+ },
+ {
+  "method": "neutral_fill",
+  "policy": "dp_wrist",
+  "family": "noise",
+  "failure_rate": 0.14583333333333337,
+  "alarm_rate": 0.375
+ },
+ {
+  "method": "neutral_fill",
+  "policy": "dp_nowrist",
+  "family": "background",
+  "failure_rate": 0.625,
+  "alarm_rate": 0.8541666666666666
+ },
+ {
+  "method": "neutral_fill",
+  "policy": "dp_nowrist",
+  "family": "camera",
+  "failure_rate": 0.7916666666666666,
+  "alarm_rate": 0.9791666666666666
+ },
+ {
+  "method": "neutral_fill",
+  "policy": "dp_nowrist",
+  "family": "layout",
+  "failure_rate": 0.33333333333333337,
+  "alarm_rate": 0.5625
+ },
+ {
+  "method": "neutral_fill",
+  "policy": "dp_nowrist",
+  "family": "light",
+  "failure_rate": 0.6739130434782609,
+  "alarm_rate": 0.7391304347826086
+ },
+ {
+  "method": "neutral_fill",
+  "policy": "dp_nowrist",
+  "family": "noise",
+  "failure_rate": 0.5,
+  "alarm_rate": 0.9583333333333334
+ },
+ {
+  "method": "whole_image",
+  "policy": "dp_wrist",
+  "family": "background",
+  "failure_rate": 0.8541666666666666,
+  "alarm_rate": 0.5416666666666666
+ },
+ {
+  "method": "whole_image",
+  "policy": "dp_wrist",
+  "family": "camera",
+  "failure_rate": 0.45833333333333337,
+  "alarm_rate": 0.5625
+ },
+ {
+  "method": "whole_image",
+  "policy": "dp_wrist",
+  "family": "layout",
+  "failure_rate": 0.5208333333333333,
+  "alarm_rate": 0.3541666666666667
+ },
+ {
+  "method": "whole_image",
+  "policy": "dp_wrist",
+  "family": "light",
+  "failure_rate": 0.9565217391304348,
+  "alarm_rate": 0.5652173913043478
+ },
+ {
+  "method": "whole_image",
+  "policy": "dp_wrist",
+  "family": "noise",
+  "failure_rate": 0.14583333333333337,
+  "alarm_rate": 0.10416666666666667
+ },
+ {
+  "method": "whole_image",
+  "policy": "dp_nowrist",
+  "family": "background",
+  "failure_rate": 0.625,
+  "alarm_rate": 0.7291666666666666
+ },
+ {
+  "method": "whole_image",
+  "policy": "dp_nowrist",
+  "family": "camera",
+  "failure_rate": 0.7916666666666666,
+  "alarm_rate": 0.9583333333333334
+ },
+ {
+  "method": "whole_image",
+  "policy": "dp_nowrist",
+  "family": "layout",
+  "failure_rate": 0.33333333333333337,
+  "alarm_rate": 0.375
+ },
+ {
+  "method": "whole_image",
+  "policy": "dp_nowrist",
+  "family": "light",
+  "failure_rate": 0.6739130434782609,
+  "alarm_rate": 0.43478260869565216
+ },
+ {
+  "method": "whole_image",
+  "policy": "dp_nowrist",
+  "family": "noise",
+  "failure_rate": 0.5,
+  "alarm_rate": 0.5416666666666666
+ }
+]

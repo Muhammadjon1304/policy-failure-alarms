@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.claude/
+runs_dl/
+runs/scores/*/export_feats/
+runs/*.log
+kaggle.json
+access_token
+.env
+# private or not part of the public release
+CLAUDE.md
+WHAT_WE_DID.txt
+paper_main.tex
+paper_overleaf.zip
+docs/DEFENCE_GUIDE.pdf
+docs/STUDY_GUIDE.md
+docs/SLIDE_SCRIPT.md
+docs/PROFESSOR_QA.md
+kaggle/__pycache__/

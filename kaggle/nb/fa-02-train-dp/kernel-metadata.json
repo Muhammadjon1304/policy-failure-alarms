@@ -1,0 +1,21 @@
+{
+ "id": "muhammadjonparpiyev/fa-02-train-dp",
+ "title": "FA 02 train DP",
+ "code_file": "fa-02-train-dp.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_tpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "muhammadjonparpiyev/fa-code"
+ ],
+ "kernel_sources": [
+  "muhammadjonparpiyev/fa-01-smoke-and-data",
+  "muhammadjonparpiyev/fa-02c-cpu-check"
+ ],
+ "competition_sources": [],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

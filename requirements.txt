@@ -1,0 +1,8 @@
+# Local CPU environment: evaluation, tables, figures, demo, tests (Python 3.10).
+# The GPU environment (MuJoCo, LIBERO-Plus, Diffusion Policy) is built by kaggle/setup_cell.sh.
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+matplotlib==3.10.9
+torch==2.14.1
+pytest==9.2.0

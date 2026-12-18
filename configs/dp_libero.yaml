@@ -1,0 +1,57 @@
+# Diffusion Policy task config for LIBERO, variant dp_wrist (third-person + wrist camera).
+# Copy into diffusion_policy/diffusion_policy/config/task/ (kaggle/setup_cell.sh does this).
+#
+# Train with the DDIM workspace (16 denoising steps at test time, ~5x cheaper than DDPM-100):
+#   cd $WORK/diffusion_policy
+#   python train.py --config-name=train_diffusion_unet_ddim_hybrid_workspace task=dp_libero \
+#     task.dataset_path=$FA_DATA/dp_libero_spatial_wrist.hdf5 task.task_name=libero_spatial \
+#     policy.num_inference_steps=16 policy.crop_shape=[116,116] \
+#     training.seed=0 training.num_epochs=300 training.checkpoint_every=5 training.rollout_every=100000 \
+#     checkpoint.topk.k=0 logging.mode=disabled dataloader.batch_size=64 dataloader.num_workers=4 \
+#     val_dataloader.num_workers=4 hydra.run.dir=$FA_DATA/dp_runs/dp_wrist_s0
+# The DDIM config uses the same workspace class as the DDPM one, only the noise scheduler differs
+# (diffusers DDIMScheduler, eta=0 -> sampling is deterministic given the initial noise, which is
+# what makes "same noise on live and counterfactual frame" exact).
+# training.resume=True (default) continues from <run dir>/checkpoints/latest.ckpt after a Kaggle restart.
+name: dp_libero
+
+shape_meta: &shape_meta
+  obs:
+    agentview_rgb:
+      shape: [3, 128, 128]
+      type: rgb
+    eye_in_hand_rgb:
+      shape: [3, 128, 128]
+      type: rgb
+    ee_pos:
+      shape: [3]
+    ee_ori:
+      shape: [3]
+    gripper_states:
+      shape: [2]
+    task_onehot:
+      shape: [10]
+  action:
+    shape: [7]
+
+task_name: libero_spatial
+dataset_path: ???
+abs_action: &abs_action False
+
+env_runner:
+  _target_: fa.dp_null_runner.NullRunner
+
+dataset:
+  _target_: fa.dp_dataset.LiberoReplayImageDataset
+  shape_meta: *shape_meta
+  dataset_path: ${task.dataset_path}
+  horizon: ${horizon}
+  pad_before: ${eval:'${n_obs_steps}-1+${n_latency_steps}'}
+  pad_after: ${eval:'${n_action_steps}-1'}
+  n_obs_steps: ${dataset_obs_steps}
+  abs_action: *abs_action
+  rotation_rep: 'rotation_6d'
+  use_legacy_normalizer: False
+  use_cache: True
+  seed: 42
+  val_ratio: 0.02
