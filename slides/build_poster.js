@@ -29,8 +29,9 @@ function bars(x, y, w, h, labels, series, o = {}) {
 const L = 0.95, R = 12.05, CW = 10.4;
 
 rect(0, 0, W, 7.35, "dk2");
-text("Telling Harmless from Harmful Visual Change", L, 0.8, 21.5, 1.15, { s: 69, b: true, c: "lt1" });
-text("Policy-aware failure alarms for robot policies", L, 2.0, 21.5, 0.8, { s: 42, c: "accent3" });
+image("slides/brand/cau_logo_white.png", W - 0.95 - 4.6, 0.95, 4.6, 4.6 * 142 / 1101, "Central Asian University");
+text("Telling Harmless from Harmful Visual Change", L, 0.85, 16.7, 1.0, { s: 50, b: true, c: "lt1" });
+text("Policy-aware failure alarms for robot policies", L, 2.0, 21.5, 0.8, { s: 40, c: "accent6" });
 text("Muhammadjon Parpiyev 230274 · Shohjahon Razzoqov 230385 · Mardonali Fayzullayev 230423", L, 3.0, 21.5, 0.5, { s: 25, c: "lt1" });
 text(`Project P20, CS3-23 · Computer Vision 4-COV-10-413 · Central Asian University · Code: ${GITHUB}`, L, 3.5, 21.5, 0.5, { s: 22, c: "accent4" });
 const [k0, k1] = get("dino_knn", "sFAR"), [o0, o1] = get("cf_drift", "sFAR");

@@ -122,7 +122,7 @@ is marked as changed, so the method becomes close to a whole-image swap.
 | `fa/demo.py` | replay demo |
 | `runs/`, `results/` | outcomes and scores; generated tables and figures |
 | `main.tex`, `main.pdf` | the paper |
-| `poster/`, `slides/` | A1 poster and slides, built by `slides/build_poster.js` and `slides/build_slides.js` |
+| `poster/`, `slides/` | A1 poster and slides (CAU colours), built by `slides/build_poster.js` and `slides/build_deck.js` from `runs/eval/summary.json` |
 | `docs/` | study guide, slide script, questions and answers; longer version of the paper |
 | `docs/README_paid_gpu.md` | the original plan for a paid GPU with OpenVLA-OFT, which was not run |
 

@@ -9,8 +9,9 @@ const METHODS = [["Action drift (ours)", "cf_drift"], ["DINOv2 k-NN", "dino_knn"
 const get = (m, k) => POL.map((p) => pct(S[`${p}/${m}`][k]));
 const FAMS = [["Clean", "clean"], ["Camera", "camera"], ["Light", "light"], ["Background", "background"], ["Layout", "layout"], ["Noise", "noise"]];
 const success = POL.map((p) => FAMS.map(([, f]) => pct(S._success[p][f][1])));
-const THEME = { name: "Failure Alarms", headFontFace: "Arial", bodyFontFace: "Arial", colors: {
-  dk1: "1B2631", lt1: "FFFFFF", dk2: "22313F", lt2: "EEF2F5", accent1: "C0392B", accent2: "2471A3",
-  accent3: "7FA6C4", accent4: "AAB7C0", accent5: "1E7B3A", accent6: "B9770E", hlink: "2471A3", folHlink: "5B6C79" } };
+// Central Asian University colours, read from centralasian.uz: navy 05164E / 0B1230, blue 1F3375, gold CC9C32.
+const THEME = { name: "CAU", headFontFace: "Arial", bodyFontFace: "Arial", colors: {
+  dk1: "0B1230", lt1: "FFFFFF", dk2: "05164E", lt2: "EEF1F7", accent1: "C0392B", accent2: "3A64B0",
+  accent3: "9FB3D9", accent4: "B4BCCB", accent5: "1E7B3A", accent6: "CC9C32", hlink: "1F3375", folHlink: "5B6478" } };
 const img = (n) => path.join(ROOT, "slides/img", n + ".png");
 module.exports = { ROOT, S, pct, POL, METHODS, get, FAMS, success, THEME, img };
