@@ -2,6 +2,8 @@
 
 Computer Vision final project (P20, group CS3-23), Central Asian University, Fall 2026–2027.
 
+Paper: [`main.pdf`](main.pdf) · Poster: [`poster/Failure_Alarms_Poster.pdf`](poster/Failure_Alarms_Poster.pdf)
+
 | Member | Student ID |
 |---|---|
 | Ravshan Jumanazarov | 230835 |

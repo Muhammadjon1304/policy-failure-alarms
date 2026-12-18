@@ -4,7 +4,7 @@ const pptxgen = require("pptxgenjs"), fs = require("fs"), path = require("path")
 const { applyTheme } = require(process.env.APPLY_THEME);
 const { ROOT, S, pct, get, FAMS, success, THEME } = require("./common.js");
 const W = 23.39, HH = 33.11, H = THEME.colors, E = [];
-const GITHUB = process.env.GITHUB_URL || "[add GitHub link]";
+const GITHUB = process.env.GITHUB_URL || "github.com/Muhammadjon1304/policy-failure-alarms";
 const rect = (x, y, w, h, c, r = 0) => E.push({ k: "rect", x, y, w, h, c, r });
 // runs: string, or array of paragraphs; a paragraph is a string or [[text, {b, c}], ...]
 const text = (t, x, y, w, h, o = {}) => E.push({ k: "text", t: Array.isArray(t) ? t : [t], x, y, w, h, s: 27, c: "dk1", ...o });
